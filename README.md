@@ -4,6 +4,9 @@
 
 ### AI Systems Architect · Language Designer · Open-Source Engineer
 
+[![ChronoFact](https://img.shields.io/badge/ChronoFact-Epistemic_AI_Backbone-f59e0b?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/chronofact)
+[![SPINE](https://img.shields.io/badge/SPINE-33_Vertebrae_Reality_Gateway-ef4444?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/spine)
+[![PulseBridge](https://img.shields.io/badge/PulseBridge-Remote_AI_IDE_Bridge-3b82f6?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/pulsebridge)
 [![The Forge](https://img.shields.io/badge/The_Forge-Multi_Agent_Swarm-ff6b00?style=for-the-badge&logo=python&logoColor=white)](https://github.com/ModernOps888/the-forge)
 [![Vitalis](https://img.shields.io/badge/Vitalis_Lang-Self_Evolving-a855f7?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/vitalis)
 [![MCPlex](https://img.shields.io/badge/MCPlex-Smart_MCP_Gateway-00f0ff?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/mcplex)
@@ -23,7 +26,10 @@ I design and build **autonomous AI systems, developer tooling, compiler backends
 
 | | Project | Category | Stack | Description |
 |---|---------|----------|-------|-------------|
-| ⚡ | **[MCPlex](https://github.com/ModernOps888/mcplex)** | Agent Infrastructure | Rust · Tokio · Axum | **The MCP Smart Gateway** — Semantic tool routing (70–90% token savings), RBAC guardrails, Prometheus metrics, and multi-model support |
+| ⚡ | **[ChronoFact](https://github.com/ModernOps888/chronofact)** | Epistemic AI Backbone | Rust · Tokio · SQLite WAL · React 19 | **4-Pillar Epistemic AI Backbone** — Real-time temporal cutoff calibration, Pre-NLI claim verifier (<0.15ms), zero-pollution L1–L3 memory, and TF-IDF tool pruning (100/100 tests) |
+| 🛡️ | **[SPINE](https://github.com/ModernOps888/spine)** | Behavioral AI Firewall | Rust · Axum · React 19 HUD | **Biological-Cybernetic Anti-Sycophancy Reality Gateway** — 33-vertebrae epistemic firewall, Level 1–4 Brutal Reality dial, reflexive apology interception, and pushback verification (43/43 tests) |
+| 📱 | **[PulseBridge](https://github.com/ModernOps888/pulsebridge)** | Remote AI IDE Bridge | Rust · Win32 GDI · Axum · React 19 PWA | **Universal Remote AI IDE Companion & Telemetry Bridge** — Sub-millisecond desktop streaming, bidirectional mobile control, and MCP bridge for Antigravity, Cursor, and VS Code |
+| 🌐 | **[MCPlex](https://github.com/ModernOps888/mcplex)** | Agent Infrastructure | Rust · Tokio · Axum | **The MCP Smart Gateway** — Semantic tool routing (70–90% token savings), RBAC guardrails, Prometheus metrics, and multi-model support |
 | 🔍 | **[AgentLens](https://github.com/ModernOps888/agentlens)** | Observability | TypeScript · React 19 · Next.js | **Chrome DevTools for AI Agents** — Time-travel debugging, real-time per-model token & cost tracking, anomaly detection, MCP-native |
 | 🔥 | **[The Forge](https://github.com/ModernOps888/the-forge)** | Code Evolution | Python · Vitalis JIT · Multi-LLM | **Multi-Agent Code Evolution** — 4 LLMs compete head-to-head in an arena, judged by a JIT compiler and bred across generations |
 | 🦀 | **[Vitalis](https://github.com/ModernOps888/vitalis)** | Compilers & Languages | Rust · Cranelift JIT + AOT | Custom self-evolving compiled language — 345 modules, 6,742 tests, native x86-64, ARM64, and RISC-V execution |
@@ -39,6 +45,119 @@ I design and build **autonomous AI systems, developer tooling, compiler backends
 ---
 
 ## 🏗 Flagship Open-Source Projects
+
+### ⚡ [ChronoFact](https://github.com/ModernOps888/chronofact) — The 4-Pillar Epistemic AI Backbone
+
+<a href="https://github.com/ModernOps888/chronofact">
+<img src="https://img.shields.io/badge/GitHub-ModernOps888/chronofact-f59e0b?style=for-the-badge&logo=github&logoColor=black" alt="ChronoFact Repo" />
+</a>
+
+A high-performance Rust microservice, MCP server, and React 19 cockpit combating **model training freezes, hallucinations, cross-session amnesia, and token cost bleed** across frontier LLMs (Gemini 4 Argon, Claude Opus 5.5, GPT-6 Astra/Sol, Grok 4.7).
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+**🕒 Temporal Radar**
+Tracks weight freeze vs. cutoff
+deltas and triggers SSRF-safe
+live web grounding when
+temporal risk ≥ 0.35
+
+</td>
+<td align="center" width="25%">
+
+**🛡️ Pre-NLI Verifier**
+Decomposes outputs into atomic
+claims and audits against
+evidence & CI code invariants
+in <0.15ms
+
+</td>
+<td align="center" width="25%">
+
+**🧠 Zero-Pollution Memory**
+3-tier L1/L2/L3 SQLite WAL
+dossier with adaptive quantile
+gating (0 unrelated tokens
+leaked across sessions)
+
+</td>
+<td align="center" width="25%">
+
+**✂️ Token Cost Optimizer**
+Intent-boosted TF-IDF schema
+pruning (70–92% token reduction)
+with 1,024-token prompt cache
+prefix floor alignment
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🛡️ [SPINE](https://github.com/ModernOps888/spine) — Biological-Cybernetic Anti-Sycophancy Reality Gateway & HUD
+
+<a href="https://github.com/ModernOps888/spine">
+<img src="https://img.shields.io/badge/GitHub-ModernOps888/spine-ef4444?style=for-the-badge&logo=github&logoColor=white" alt="SPINE Repo" />
+</a>
+
+A biological-cybernetic firewall and anti-sycophancy gateway mapping human spinal biomechanics to **33 discrete epistemic invariants** (`C1–C7`, `T1–T12`, `L1–L5`, `S1–S5`, `Co1–Co4`). SPINE strips flattery traps, decouples credential intimidation, intercepts unearned apologies in real-time SSE streams, and projects live vertebral telemetry to a React 19 HUD (`:3333`).
+
+<table>
+<tr>
+<td width="50%">
+
+**Core Epistemic Defenses**
+- **33 Cybernetic Vertebrae** — Sensory framing filters (`C1–C7`), epistemic core (`T1–T12`), operational stability (`L1–L5`), structural integrity (`S1–S5`), and Level 4 Brutal Reality (`Co4`)
+- **Bi-Directional Pushback Grounding (Invariant T1)** — Distinguishes verifiable compiler/runtime diagnostics (`ConcedeAndCorrect`) from authority intimidation (`HoldTheLine`)
+- **Two-Phase Stream Sanitizer** — Sub-microsecond Aho-Corasick lexical automaton (`<0.2µs`) with 64-byte cross-chunk sliding lookahead and inline mid-stream corrective pivots
+
+</td>
+<td width="50%">
+
+**Production & Enterprise Capabilities**
+- **Prompt Cache Immutability** — Preserves multi-turn user history 100% byte-for-byte while injecting localized XML vertebral directives
+- **Multi-Provider CoT Exemption** — Preserves internal reasoning channels (`Gemini 4 Argon`, `OpenAI o1/o3/Astra`, `Claude Thinking`, `DeepSeek-R1 <think>`) with UTF-8 char-boundary safety
+- **Adversarial Red-Team & CI Gate Attestation** — Generates SHA-256 HMAC `SPINE-REALITY-GATE:v1` tokens for deployment gating
+
+</td>
+</tr>
+</table>
+
+---
+
+### 📱 [PulseBridge](https://github.com/ModernOps888/pulsebridge) — Universal Remote AI IDE Companion & Telemetry Bridge
+
+<a href="https://github.com/ModernOps888/pulsebridge">
+<img src="https://img.shields.io/badge/GitHub-ModernOps888/pulsebridge-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="PulseBridge Repo" />
+</a>
+
+A zero-dependency Rust host daemon, React 19 progressive web app (PWA), and MCP server that streams your workstation's AI IDE (**Antigravity, Cursor, VS Code**) and live agent reasoning directly to your smartphone over LAN or TLS-encrypted WAN/4G tunnels.
+
+<table>
+<tr>
+<td width="50%">
+
+**Mobile Companion & IDE Control**
+- **Native Win32 GDI Streaming** — Sub-millisecond desktop frame capture (`75+ req/sec`) with High-DPI zoom, touch-to-click, and remote mouse wheel scrolling
+- **Bidirectional Prompt & Caret Injection** — Hardware scan-code and `AttachThreadInput` clipboard injection into active AI IDE composer panels
+- **Human-in-the-Loop MCP Tools** — `notify_phone`, `ask_phone`, `update_task`, and `check_inbox` with one-tap mobile decision chips
+
+</td>
+<td width="50%">
+
+**Zero-Trust Security Architecture**
+- **Kernel-Level Peer Rate Limiting** — Brute-force PIN lockout keyed strictly on physical `ConnectInfo<SocketAddr>` (immune to `X-Forwarded-For` spoofing)
+- **100% Bearer-Gated Action & WebSocket Handshakes** — Silences telemetry streams until token verification completes
+- **Opt-In Sandboxed DevOps Allowlist** — Rejects shell chaining (`&`, `;`, `|`, `` ` ``) and scrubs credentials from browser URL history in memory
+
+</td>
+</tr>
+</table>
+
+---
 
 ### ⚡ [MCPlex](https://github.com/ModernOps888/mcplex) — The Model Context Protocol Smart Gateway
 
@@ -364,7 +483,9 @@ A suite of 10+ production-grade developer tools, interactive academies, and plat
 
 ### 🎯 Current Focus
 
-- ⚡ Expanding **MCPlex** smart gateway with dynamic semantic routing and vector tool-indexing
+- ⚡ **ChronoFact & SPINE Dual-Pillar Grounding** — Real-time temporal horizon calibration, Pre-NLI claim verification, and 33-vertebrae anti-sycophancy enforcement for frontier models (`Gemini 4 Argon`, `Claude Opus 5.5`, `GPT-6 Astra`)
+- 📱 **PulseBridge** — Sub-millisecond remote AI IDE streaming and mobile human-in-the-loop MCP telemetry for Antigravity, Cursor, and VS Code
+- 🌐 Expanding **MCPlex** smart gateway with dynamic semantic routing and vector tool-indexing
 - 🔍 Advancing **AgentLens** for deep inspection and real-time cost tracking of autonomous multi-agent runtimes
 - 🧬 **Vitalis** compiler cross-compilation (x86_64, AArch64, RISC-V) and self-hosted bootstrap pipeline
 - 🤖 Scaling multi-agent code evolution and Pareto consensus in **The Forge**
