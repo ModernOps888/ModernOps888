@@ -12,7 +12,6 @@
 [![MCPlex](https://img.shields.io/badge/MCPlex-Smart_MCP_Gateway-00f0ff?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/mcplex)
 [![AgentLens](https://img.shields.io/badge/AgentLens-DevTools_for_Agents-10b981?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/ModernOps888/agentlens)
 [![Free Tools](https://img.shields.io/badge/10+_Free-Dev_Tools-a78bfa?style=for-the-badge&logo=nextdotjs&logoColor=black)](https://infinitytechstack.uk)
-[![Consulting](https://img.shields.io/badge/Book_Consulting-22c55e?style=for-the-badge&logo=calendar&logoColor=white)](https://infinitytechstack.uk/consulting)
 
 </div>
 
@@ -490,57 +489,6 @@ A suite of 10+ production-grade developer tools, interactive academies, and plat
 - 🧬 **Vitalis** compiler cross-compilation (x86_64, AArch64, RISC-V) and self-hosted bootstrap pipeline
 - 🤖 Scaling multi-agent code evolution and Pareto consensus in **The Forge**
 - 🛡️ Open-source zero-trust security architectures, IAM, and AI agent guardrails
-
----
-
-### ⚡ Consulting & Services
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-**🔒 AI Security Audits**
-Threat modelling, prompt injection
-defence, model supply-chain review
-
-*from £350*
-
-</td>
-<td align="center" width="25%">
-
-**🏗️ Architecture Advisory**
-System design for autonomous AI,
-multi-agent pipelines, Rust toolchains
-
-*£400 / hr*
-
-</td>
-<td align="center" width="25%">
-
-**⚡ Custom Toolchain Builds**
-Compilers, JIT engines, FFI bridges,
-SIMD-accelerated libraries
-
-*Scoped quote*
-
-</td>
-<td align="center" width="25%">
-
-**🛡️ M365 & Zero Trust**
-Entra ID, Intune, Defender, Purview,
-Sentinel — full stack hardening
-
-*Scoped quote*
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[![Book a Session](https://img.shields.io/badge/Book_a_Consulting_Session_→-infinitytechstack.uk/consulting-22c55e?style=for-the-badge)](https://infinitytechstack.uk/consulting)
-
-</div>
 
 ---
 
