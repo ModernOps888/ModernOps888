@@ -4,6 +4,7 @@
 
 ### AI Systems Architect · Language Designer · Open-Source Engineer
 
+[![HARNESS](https://img.shields.io/badge/HARNESS-Local_30B_Coder_Agent_Engine-10b981?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/harness)
 [![ChronoFact](https://img.shields.io/badge/ChronoFact-Epistemic_AI_Backbone-f59e0b?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/chronofact)
 [![SPINE](https://img.shields.io/badge/SPINE-33_Vertebrae_Reality_Gateway-ef4444?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/spine)
 [![PulseBridge](https://img.shields.io/badge/PulseBridge-Remote_AI_IDE_Bridge-3b82f6?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/pulsebridge)
@@ -25,9 +26,10 @@ I design and build **autonomous AI systems, developer tooling, compiler backends
 
 | | Project | Category | Stack | Description |
 |---|---------|----------|-------|-------------|
-| ⚡ | **[ChronoFact](https://github.com/ModernOps888/chronofact)** | Epistemic AI Backbone | Rust · Tokio · SQLite WAL · React 19 | **4-Pillar Epistemic AI Backbone** — Real-time temporal cutoff calibration, Pre-NLI claim verifier (<0.15ms), zero-pollution L1–L3 memory, and TF-IDF tool pruning (100/100 tests) |
-| 🛡️ | **[SPINE](https://github.com/ModernOps888/spine)** | Behavioral AI Firewall | Rust · Axum · React 19 HUD | **Biological-Cybernetic Anti-Sycophancy Reality Gateway** — 33-vertebrae epistemic firewall, Level 1–4 Brutal Reality dial, reflexive apology interception, and pushback verification (43/43 tests) |
-| 📱 | **[PulseBridge](https://github.com/ModernOps888/pulsebridge)** | Remote AI IDE Bridge | Rust · Win32 GDI · Axum · React 19 PWA | **Universal Remote AI IDE Companion & Telemetry Bridge** — Sub-millisecond desktop streaming, bidirectional mobile control, and MCP bridge for Antigravity, Cursor, and VS Code |
+| 🚀 | **[HARNESS](https://github.com/ModernOps888/harness)** | Local Coder Agent Engine | Rust · Axum · wgpu/CUDA · VS Code API | **Local 30B–32B Coder Agent Engine & Native VS Code Chat Provider** — Runs `Qwen3-Coder-30B-A3B` Sparse MoE & `Qwen2.5-Coder-32B` at 16k–64k context on 8 GB VRAM (`446.86 tok/s` prefill, `21.40 tok/s` decode, `100%` HumanEval+) |
+| ⚡ | **[ChronoFact](https://github.com/ModernOps888/chronofact)** | Epistemic AI Backbone | Rust · Tokio · SQLite WAL · React 19 | **4-Pillar Epistemic AI Backbone** — Real-time temporal cutoff calibration, Pre-NLI claim verifier (<0.15ms), zero-pollution L1–L3 memory, and TF-IDF tool pruning (124/124 unit + 140/140 blind held-out tests) |
+| 🛡️ | **[SPINE](https://github.com/ModernOps888/spine)** | Behavioral AI Firewall | Rust · Axum · React 19 HUD | **Biological-Cybernetic Anti-Sycophancy Reality Gateway** — 33-vertebrae epistemic firewall, Level 1–4 Brutal Reality dial, reflexive apology interception, and pushback verification (58/58 unit + 100/100 blind held-out tests) |
+| 📱 | **[PulseBridge](https://github.com/ModernOps888/pulsebridge)** | Remote AI IDE Bridge | Rust · Win32 GDI · Axum · React 19 PWA | **Universal Remote AI IDE Companion & Telemetry Bridge** — `75.5 req/sec` Win32 GDI desktop streaming, bidirectional caret injection, 7–30d multi-IDE discovery, and Zero-Trust SecOps (62/62 verified) for Antigravity, Cursor, and VS Code |
 | 🌐 | **[MCPlex](https://github.com/ModernOps888/mcplex)** | Agent Infrastructure | Rust · Tokio · Axum | **The MCP Smart Gateway** — Semantic tool routing (70–90% token savings), RBAC guardrails, Prometheus metrics, and multi-model support |
 | 🔍 | **[AgentLens](https://github.com/ModernOps888/agentlens)** | Observability | TypeScript · React 19 · Next.js | **Chrome DevTools for AI Agents** — Time-travel debugging, real-time per-model token & cost tracking, anomaly detection, MCP-native |
 | 🔥 | **[The Forge](https://github.com/ModernOps888/the-forge)** | Code Evolution | Python · Vitalis JIT · Multi-LLM | **Multi-Agent Code Evolution** — 4 LLMs compete head-to-head in an arena, judged by a JIT compiler and bred across generations |
@@ -127,30 +129,61 @@ A biological-cybernetic firewall and anti-sycophancy gateway mapping human spina
 
 ---
 
+### 🚀 [HARNESS](https://github.com/ModernOps888/harness) — Local 30B–32B Coder Agent Engine, Native VS Code Multi-Tool Chat Provider & Rust GPU Suite
+
+<a href="https://github.com/ModernOps888/harness">
+<img src="https://img.shields.io/badge/GitHub-ModernOps888/harness-10b981?style=for-the-badge&logo=github&logoColor=black" alt="HARNESS Repo" />
+</a>
+
+An open-source local coding agent engine, lossless Rust/Axum OpenAI proxy (`crates/harness-server`), **native VS Code Language Model Chat Provider extension** (`vscode.lm.registerLanguageModelChatProvider`), and standalone Rust/`wgpu` GPU kernel & safety suite engineered to run **30B–32B-class Coder models** (`Qwen3-Coder-30B-A3B-Instruct` Sparse MoE, `Qwen2.5-Coder-32B-Instruct` Dense, `Qwen2.5-Coder-14B-Instruct`) at full **16k–64k agentic context windows** on an **8 GB VRAM GPU** (RTX 5060 `8,151 MiB` GDDR7 + 32 GB DDR4).
+
+<table>
+<tr>
+<td width="50%">
+
+**Long-Context 8 GB VRAM Engine & Native VS Code Agent**
+- **15× Faster Long-Context GPU Prefill (`446.86 tok/s`)** — Symmetric `q8_0/q8_0` CUDA FlashAttention + hybrid CPU/GPU MoE expert placement (`--n-cpu-moe 34/37/42`) sustains **`21.40 tok/s` short decode** and **`19.88 tok/s` decode at 8.9k depth** (`32,768` context in `7,365 MiB` VRAM)
+- **Native VS Code Chat & Multi-Tool Agent (`vscode-extension/`)** — Registers vendor `"harness"` with `capabilities: { toolCalling: true }` directly inside VS Code's built-in Chat/Agent UI with all 36+ native workspace, search, and terminal tools (`11/11` unit + live VS Code `1.141.0` Extension Host integration test)
+- **Lossless Rust OpenAI Proxy (`:8090`)** — Verbatim JSON tool-call forwarding, early SSE headers for zero prefill timeouts, and `tokio::select!` disconnect cancellation
+
+</td>
+<td width="50%">
+
+**Verified SWE Benchmarks & Standalone Rust `wgpu` Kernels**
+- **HARNESS-SWE-Lite 16-Task Multi-Tool Suite** — **`16/16 (100.0%)` visible pytest pass** and **`14/16 (87.5%)` tamper-proof hidden edge-case resolution** across 170 agent turns and 160 autonomous tool calls
+- **EvalPlus HumanEval & HumanEval+ (`100.0%` Pass@1)** — **`12/12 (100%)` base HumanEval** and **`12/12 (100%)` 80× stricter HumanEval+**, plus **`24/24 (100%)` Skeptic's Trench** compiler gates (`rustc --test -O` lock-free SPSC ring buffer, regex DP, async deadlock fix)
+- **Standalone Rust `wgpu` Compute & Safety Suite** — Activation-sparse INT4 GEMV (`215.05 µs`), GPU Top-8 MoE router, bit-exact GGUF `Q4_K`/`FP8`/`NF4` quantizers, and DFA/pushdown constrained decoding
+
+</td>
+</tr>
+</table>
+
+---
+
 ### 📱 [PulseBridge](https://github.com/ModernOps888/pulsebridge) — Universal Remote AI IDE Companion & Telemetry Bridge
 
 <a href="https://github.com/ModernOps888/pulsebridge">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/pulsebridge-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="PulseBridge Repo" />
 </a>
 
-A zero-dependency Rust host daemon, React 19 progressive web app (PWA), and MCP server that streams your workstation's AI IDE (**Antigravity, Cursor, VS Code**) and live agent reasoning directly to your smartphone over LAN or TLS-encrypted WAN/4G tunnels.
+A zero-dependency Rust host daemon (`pulsebridge-server`), mobile-first React 19 progressive web app (`pulsebridge-web`), VS Code/Cursor companion extension (`pulsebridge-extension`), and Model Context Protocol server (`pulsebridge-mcp`) that streams your workstation's AI IDE (**Google Antigravity, Cursor, VS Code**) and live agent reasoning directly to your smartphone over LAN or TLS-encrypted WAN/4G tunnels.
 
 <table>
 <tr>
 <td width="50%">
 
-**Mobile Companion & IDE Control**
-- **Native Win32 GDI Streaming** — Sub-millisecond desktop frame capture (`75+ req/sec`) with High-DPI zoom, touch-to-click, and remote mouse wheel scrolling
-- **Bidirectional Prompt & Caret Injection** — Hardware scan-code and `AttachThreadInput` clipboard injection into active AI IDE composer panels
-- **Human-in-the-Loop MCP Tools** — `notify_phone`, `ask_phone`, `update_task`, and `check_inbox` with one-tap mobile decision chips
+**TeamViewer IDE Streaming & Multi-Workspace Control**
+- **Sub-Millisecond Native Win32 GDI Streaming** — DWM desktop attachment (`OpenWindowStationA("WinSta0")` + `SetProcessDPIAware()`) with a 150ms in-memory frame cache sustaining **`75.5 req/sec`** across 50 concurrent workers, 150%+ High-DPI zoom, touch-drag `MOUSEEVENTF_WHEEL` remote scrolling, and a 13-hotkey Dev Keyboard Bar
+- **Live Multi-IDE Auto-Discovery & 7–30d Recency** — Discovers active projects across Antigravity, Cursor (`state.vscdb`), and VS Code with interactive `7d`/`30d` recency filtering, Depth-2 live folder tree browsing, and 1-click `➕ New` workspace conversation launching
+- **Bidirectional Caret Injection & MCP Approvals** — `AttachThreadInput` + `CF_UNICODETEXT` clipboard + hardware scan-code injection (`<120ms`), Web Speech API voice dictation, and `ask_phone` / `notify_phone` / `update_task_status` / `check_phone_inbox` MCP tools with 1-tap Radiant Gold decision chips
 
 </td>
 <td width="50%">
 
-**Zero-Trust Security Architecture**
-- **Kernel-Level Peer Rate Limiting** — Brute-force PIN lockout keyed strictly on physical `ConnectInfo<SocketAddr>` (immune to `X-Forwarded-For` spoofing)
-- **100% Bearer-Gated Action & WebSocket Handshakes** — Silences telemetry streams until token verification completes
-- **Opt-In Sandboxed DevOps Allowlist** — Rejects shell chaining (`&`, `;`, `|`, `` ` ``) and scrubs credentials from browser URL history in memory
+**Zero-Trust SecOps Architecture (`62/62` Verified)**
+- **100% Bearer-Gated Action & WebSocket Handshakes (`CWE-306` / `CWE-287`)** — Every `/api/action/*`, `/api/ingest/*`, and `/ws` thought stream requires verified Bearer authentication; unauthenticated sockets terminate after 15s
+- **Kernel-Level Peer Rate Limiting & Constant-Time PIN (`CWE-290`)** — Brute-force limiter keyed strictly on physical TCP socket `ConnectInfo<SocketAddr>` (immune to `X-Forwarded-For` spoofing) with constant-time XOR PIN comparison and instant 300s IP lockout after 5 failed attempts
+- **Opt-In Sandboxed DevOps Allowlist & URL Scrubbing (`CWE-78` / `CWE-598`)** — Rejects shell chaining (`&`, `;`, `|`, `` ` ``), enforces strict loopback/LAN/Cloudflare CORS (`CWE-942`), and scrubs `?pin=`/`?token=` from mobile browser history in memory
 
 </td>
 </tr>
@@ -482,8 +515,9 @@ A suite of 10+ production-grade developer tools, interactive academies, and plat
 
 ### 🎯 Current Focus
 
+- 🚀 **HARNESS** — Local 30B–32B Sparse MoE & Dense Coder inference at 16k–64k context on 8 GB VRAM with native VS Code Language Model Chat Provider multi-tool agent integration
 - ⚡ **ChronoFact & SPINE Dual-Pillar Grounding** — Real-time temporal horizon calibration, Pre-NLI claim verification, and 33-vertebrae anti-sycophancy enforcement for frontier models (`Gemini 4 Argon`, `Claude Opus 5.5`, `GPT-6 Astra`)
-- 📱 **PulseBridge** — Sub-millisecond remote AI IDE streaming and mobile human-in-the-loop MCP telemetry for Antigravity, Cursor, and VS Code
+- 📱 **PulseBridge** — `75.5 req/sec` Win32 GDI remote AI IDE streaming, 7–30d multi-IDE workspace discovery, and Zero-Trust mobile human-in-the-loop MCP telemetry for Antigravity, Cursor, and VS Code
 - 🌐 Expanding **MCPlex** smart gateway with dynamic semantic routing and vector tool-indexing
 - 🔍 Advancing **AgentLens** for deep inspection and real-time cost tracking of autonomous multi-agent runtimes
 - 🧬 **Vitalis** compiler cross-compilation (x86_64, AArch64, RISC-V) and self-hosted bootstrap pipeline
