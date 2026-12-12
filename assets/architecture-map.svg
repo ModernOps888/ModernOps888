@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="302" viewBox="0 0 1200 302" role="img" aria-label="Infinity Tech Stack 3-Tier Systems Architecture">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111728"/>
+      <stop offset="100%" stop-color="#090c15"/>
+    </linearGradient>
+    <linearGradient id="aprism" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c9dc"/>
+      <stop offset="50%" stop-color="#9683de"/>
+      <stop offset="100%" stop-color="#e06b36"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="300" rx="12" fill="url(#abg)" stroke="#94b8ee" stroke-opacity="0.24" stroke-width="1.1"/>
+  <rect x="1" y="1" width="1198" height="2" rx="1" fill="url(#aprism)" opacity="0.8"/>
+
+  <!-- Header bar -->
+  <text x="24" y="27" fill="#64d6e3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">SYSTEMS ARCHITECTURE // THREE-LAYER STACK OVERVIEW</text>
+  <text x="1176" y="27" text-anchor="end" fill="#7084a4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.0">BARE-METAL TO BROWSER · ZERO LOCK-IN</text>
+  <line x1="0" y1="39" x2="1200" y2="39" stroke="#94b0dc" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- TIER 1: Runtimes, Compilers & Research -->
+  <text x="24" y="61" fill="#22c9dc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.3">01 // LOCAL 8 GB INFERENCE, COMPILERS &amp; PUBLISHED RESEARCH</text>
+  <g transform="translate(24, 70)">
+    <rect x="0" y="0" width="276" height="58" rx="8" fill="#131c31" stroke="#22c9dc" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="14" y="23" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">HARNESS Engine</text>
+    <text x="262" y="23" text-anchor="end" fill="#64d6e3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">MIT · RUST</text>
+    <text x="14" y="43" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">30B MoE · 21.4 tok/s · 446.9 prefill</text>
+
+    <rect x="292" y="0" width="276" height="58" rx="8" fill="#131c31" stroke="#9683de" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="306" y="23" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Cortex v5.0-H31</text>
+    <text x="554" y="23" text-anchor="end" fill="#c7a9eb" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">ZENODO V5</text>
+    <text x="306" y="43" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">8B 3:1 Hybrid · 66.4 tok/s · 2.28 J/tok</text>
+
+    <rect x="584" y="0" width="276" height="58" rx="8" fill="#131c31" stroke="#e06b36" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="598" y="23" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Vitalis v1333</text>
+    <text x="846" y="23" text-anchor="end" fill="#f09567" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">MIT · RUST</text>
+    <text x="598" y="43" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Self-Hosting Cranelift JIT · 345 mods</text>
+
+    <rect x="876" y="0" width="276" height="58" rx="8" fill="#131c31" stroke="#3cbf8e" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="890" y="23" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">VOID 4.0 &amp; Freedom OS</text>
+    <text x="1138" y="23" text-anchor="end" fill="#64d1b4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">SHOWCASE</text>
+    <text x="890" y="43" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">7.6B RLVR (90%) · Bare-Metal x86_64</text>
+  </g>
+
+  <!-- Connectors -->
+  <line x1="162" y1="128" x2="162" y2="152" stroke="#94b0dc" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="454" y1="128" x2="454" y2="152" stroke="#94b0dc" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="746" y1="128" x2="746" y2="152" stroke="#94b0dc" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="1038" y1="128" x2="1038" y2="152" stroke="#94b0dc" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- TIER 2: Guardrails, MCP & Security -->
+  <text x="24" y="150" fill="#dfb048" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.3">02 // EPISTEMIC GUARDRAILS, MCP ROUTING &amp; SELF-HOSTED SECURITY</text>
+  <g transform="translate(24, 159)">
+    <rect x="0" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#df5f78" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="14" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Project SPINE v1.4.2</text>
+    <text x="262" y="21" text-anchor="end" fill="#f59cad" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">65/65 TESTS</text>
+    <text x="14" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">33-Vertebrae Anti-Sycophancy · &lt;0.2 us</text>
+
+    <rect x="292" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#dfb048" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="306" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">ChronoFact v1.4.2</text>
+    <text x="554" y="21" text-anchor="end" fill="#e5c465" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">136/136</text>
+    <text x="306" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Epistemic Drift &lt;5 ms · 74-92% Cut</text>
+
+    <rect x="584" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#22c9dc" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="598" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">MCPlex v0.7.3</text>
+    <text x="846" y="21" text-anchor="end" fill="#64d6e3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">15 STARS</text>
+    <text x="598" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Smart MCP Gateway · RBAC · 70-90% Save</text>
+
+    <rect x="876" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#3cbf8e" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="890" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Infinity Security Stack</text>
+    <text x="1138" y="21" text-anchor="end" fill="#64d1b4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">APACHE-2.0</text>
+    <text x="890" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Rust OIDC · Observe · Data · Stream</text>
+  </g>
+
+  <!-- TIER 3: Cockpit, Tools & Learning -->
+  <text x="24" y="235" fill="#3cbf8e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.3">03 // DEVELOPER COCKPIT, BROWSER TOOLS &amp; FREE INTERACTIVE EDUCATION</text>
+  <g transform="translate(24, 244)">
+    <rect x="0" y="0" width="372" height="44" rx="8" fill="#0f1526" stroke="#94b0dc" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="14" y="26" fill="#dce6f7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">PulseBridge v2.0 · AgentLens · The Forge</text>
+
+    <rect x="390" y="0" width="372" height="44" rx="8" fill="#0f1526" stroke="#94b0dc" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="404" y="26" fill="#dce6f7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">8 Free Tools: Humaniser · EU AI Act · CostForge</text>
+
+    <rect x="780" y="0" width="372" height="44" rx="8" fill="#0f1526" stroke="#94b0dc" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="794" y="26" fill="#dce6f7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">9 Academies + 4 Guides · 309 CLI Labs · Free</text>
+  </g>
+</svg>
