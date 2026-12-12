@@ -12,7 +12,8 @@
 [![Vitalis](https://img.shields.io/badge/Vitalis_Lang-Self_Evolving-a855f7?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/vitalis)
 [![MCPlex](https://img.shields.io/badge/MCPlex-Smart_MCP_Gateway-00f0ff?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ModernOps888/mcplex)
 [![AgentLens](https://img.shields.io/badge/AgentLens-DevTools_for_Agents-10b981?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/ModernOps888/agentlens)
-[![Free Tools](https://img.shields.io/badge/13+_Free-Dev_Tools-a78bfa?style=for-the-badge&logo=nextdotjs&logoColor=black)](https://infinitytechstack.uk)
+[![Cortex v5.0](https://img.shields.io/badge/Cortex_v5.0-Zenodo_Preprint_v5-8b5cf6?style=for-the-badge&logo=zenodo&logoColor=white)](https://infinitytechstack.uk/axiom)
+[![Infinity Platform](https://img.shields.io/badge/Infinity-9_Academies_%C2%B7_8_Free_Tools-a78bfa?style=for-the-badge&logo=nextdotjs&logoColor=black)](https://infinitytechstack.uk)
 
 </div>
 
@@ -51,6 +52,9 @@ I build **local AI inference engines, developer tooling, compilers, and multi-ag
 
 <a href="https://github.com/ModernOps888/chronofact">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/chronofact-f59e0b?style=for-the-badge&logo=github&logoColor=black" alt="ChronoFact Repo" />
+</a>
+<a href="https://infinitytechstack.uk/chronofact">
+<img src="https://img.shields.io/badge/Live_Lab-infinitytechstack.uk/chronofact-06b6d4?style=for-the-badge" alt="ChronoFact Live Lab" />
 </a>
 
 A fast Rust microservice, MCP server, and React 19 cockpit built to solve **model training freezes, hallucinations, cross-session amnesia, and token cost bloat** across frontier LLMs (Gemini 4 Argon, Claude Opus 5.5, GPT-6 Astra/Sol, Grok 4.7).
@@ -103,6 +107,9 @@ prefix floor alignment
 <a href="https://github.com/ModernOps888/spine">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/spine-ef4444?style=for-the-badge&logo=github&logoColor=white" alt="SPINE Repo" />
 </a>
+<a href="https://infinitytechstack.uk/spine">
+<img src="https://img.shields.io/badge/Live_HUD-infinitytechstack.uk/spine-10b981?style=for-the-badge" alt="SPINE Live Simulator" />
+</a>
 
 A biological-cybernetic firewall and anti-sycophancy gateway mapping human spinal biomechanics to **33 discrete epistemic invariants** (`C1 to C7`, `T1 to T12`, `L1 to L5`, `S1 to S5`, `Co1 to Co4`). SPINE strips flattery traps, ignores credential intimidation, intercepts unearned apologies in real-time SSE streams, and streams live vertebral telemetry to a React 19 HUD (`:3333`).
 
@@ -133,6 +140,9 @@ A biological-cybernetic firewall and anti-sycophancy gateway mapping human spina
 
 <a href="https://github.com/ModernOps888/harness">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/harness-10b981?style=for-the-badge&logo=github&logoColor=black" alt="HARNESS Repo" />
+</a>
+<a href="https://infinitytechstack.uk/harness">
+<img src="https://img.shields.io/badge/Live_Showcase-infinitytechstack.uk/harness-22c9dc?style=for-the-badge" alt="HARNESS Live Showcase" />
 </a>
 
 An open-source local coding agent engine, lossless Rust/Axum OpenAI proxy (`crates/harness-server`), **native VS Code Language Model Chat Provider extension** (`vscode.lm.registerLanguageModelChatProvider`), and standalone Rust/`wgpu` GPU kernel & safety suite built to run **30B to 32B Coder models** (`Qwen3-Coder-30B-A3B-Instruct` Sparse MoE, `Qwen2.5-Coder-32B-Instruct` Dense, `Qwen2.5-Coder-14B-Instruct`) at full **16k to 64k agentic context windows** on an **8 GB VRAM GPU** (RTX 5060 `8,151 MiB` GDDR7 + 32 GB DDR4).
@@ -165,6 +175,9 @@ An open-source local coding agent engine, lossless Rust/Axum OpenAI proxy (`crat
 <a href="https://github.com/ModernOps888/pulsebridge">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/pulsebridge-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="PulseBridge Repo" />
 </a>
+<a href="https://infinitytechstack.uk/pulsebridge">
+<img src="https://img.shields.io/badge/Live_Simulator-infinitytechstack.uk/pulsebridge-eab308?style=for-the-badge" alt="PulseBridge Live Simulator" />
+</a>
 
 A zero-dependency Rust host daemon (`pulsebridge-server`), mobile-first React 19 progressive web app (`pulsebridge-web`), VS Code/Cursor companion extension (`pulsebridge-extension`), and Model Context Protocol server (`pulsebridge-mcp`) that streams your workstation's AI IDE (**Google Antigravity, Cursor, VS Code**) and live agent reasoning directly to your phone over LAN or TLS-encrypted WAN/4G tunnels.
 
@@ -195,6 +208,9 @@ A zero-dependency Rust host daemon (`pulsebridge-server`), mobile-first React 19
 
 <a href="https://github.com/ModernOps888/mcplex">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/mcplex-00f0ff?style=for-the-badge&logo=github&logoColor=black" alt="MCPlex Repo" />
+</a>
+<a href="https://infinitytechstack.uk/mcp">
+<img src="https://img.shields.io/badge/MCP_Academy-infinitytechstack.uk/mcp-3b82f6?style=for-the-badge" alt="MCP Academy" />
 </a>
 
 A high-throughput, asynchronous gateway for the **Model Context Protocol (MCP)** written in Rust. MCPlex sits between AI agents and dozens of MCP tool servers to route requests, cut token bloat, and enforce RBAC policies.
@@ -256,6 +272,9 @@ and Axum web framework
 
 <a href="https://github.com/ModernOps888/agentlens">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/agentlens-10b981?style=for-the-badge&logo=github&logoColor=white" alt="AgentLens Repo" />
+</a>
+<a href="https://infinitytechstack.uk/agents-academy">
+<img src="https://img.shields.io/badge/Agents_Academy-infinitytechstack.uk/agents--academy-818cf8?style=for-the-badge" alt="Agents Academy" />
 </a>
 
 An interactive developer cockpit and observability tool built for **agentic LLM workflows**. Inspect multi-turn agent execution loops, track per-model token spend in real time, and debug tool-calling failures.
@@ -325,6 +344,9 @@ An open-source multi-agent code evolution platform where **4 distinct LLMs compe
 <a href="https://github.com/ModernOps888/vitalis">
 <img src="https://img.shields.io/badge/GitHub-ModernOps888/vitalis-a855f7?style=for-the-badge&logo=github&logoColor=white" alt="Vitalis Repo" />
 </a>
+<a href="https://infinitytechstack.uk/vitalis-v1333">
+<img src="https://img.shields.io/badge/Live_Showcase-infinitytechstack.uk/vitalis--v1333-22d3ee?style=for-the-badge" alt="Vitalis Live Showcase" />
+</a>
 
 A compiled programming language built from scratch in **Rust** that generates native machine code via **Cranelift JIT and AOT**. Includes a built-in code evolution engine, static effect system, and lifetime analysis. Cross-compiles to x86-64, AArch64 (ARM64), and RISC-V 64.
 
@@ -373,38 +395,47 @@ Cross-platform multi-GPU hardware profiling, practical VRAM model fitting, and l
 
 ---
 
-### 🛠️ Free Developer Tools & Ecosystem ([infinitytechstack.uk](https://infinitytechstack.uk))
+### 🔬 Published Research & Systems Showcases
 
-A collection of 13+ developer tools, interactive AI academies, and browser utilities. Everything is free to use with no sign-up required.
+- 🧠 **[Neuromantix Cortex v5.0-H31 (8B)](https://infinitytechstack.uk/axiom)** · [Zenodo Preprint v5 (`10.5281/zenodo.25099292`)](https://zenodo.org/records/25099292): 3:1 QK-Norm SWA-3072 + Gated DeltaNet hybrid (`343.05 MiB` O(1) state @ 32K), `66.37 -> 58.56 tok/s` flat 8K decode (`2.280 J/tok` = `3.05x` lower energy) in `5.129 GB` VRAM on an 8 GB RTX 5060, live 4-way neurogenesis (`69.62%` Broad-800, `+5.00 pts` over Dense Qwen3-8B), zero-forgetting wake/sleep consolidation (`+4.404 nats`), and zero-backprop 8B ES in `5.556 GB` VRAM.
+- 🔥 **[VOID 4.0](https://infinitytechstack.uk/void)**: 7.6B Q4_K_M distilled code & math engine (`90.0%` standalone pass at `70-74 tok/s` in `4.36 GiB` VRAM) with Rust TTC gateway and C++20 sandbox.
+- 🖥️ **[Freedom OS](https://infinitytechstack.uk/freedom)**: Zero-dependency bare-metal x86_64 OS kernel in Rust (`30` modules, UEFI boot, virtio-net TCP/IP stack, GUI compositor & NexusCode IDE).
+- 🛡️ **[Infinity Security Stack](https://infinitytechstack.uk/infinity-security)** & **[27 OSS Alternatives](https://infinitytechstack.uk/alternatives)**: Self-hosted Rust replacements for [Auth0](https://infinitytechstack.uk/alternatives/auth0), [Datadog](https://infinitytechstack.uk/alternatives/datadog), [Pinecone](https://infinitytechstack.uk/alternatives/pinecone), and [Kafka](https://infinitytechstack.uk/alternatives/kafka).
+
+---
+
+### 🛠️ 8 Free Browser Tools, 9 Interactive Academies & 4 Field Guides ([infinitytechstack.uk](https://infinitytechstack.uk))
+
+100% free, zero sign-up, client-local progress (`310` lessons · `309` interactive CLI labs · `677` quizzes).
 
 <table>
 <tr>
 <td width="50%">
-  
-**Free Developer Tools**
-- ⬢ **[Prompt Studio](https://infinitytechstack.uk/prompt-playground)**: 60-model prompt engineering sandbox, simulator & MCP builder
-- ⬡ **[Forge SEO](https://infinitytechstack.uk/forge-seo)**: Meta tags & SERP snippet generator
-- ◈ **[ResumeForge](https://infinitytechstack.uk/resume-builder)**: Developer resume builder with role tailoring
-- ⎔ **[SchemaForge](https://infinitytechstack.uk/schema-generator)**: JSON-LD structured data generator
-- △ **[JSONForge](https://infinitytechstack.uk/json-formatter)**: JSON formatter, validator, and diff tool
-- ◇ **[ColorForge](https://infinitytechstack.uk/color-palette)**: UI color palette & contrast generator
-- ◈ **[ReadmeForge](https://infinitytechstack.uk/readme-generator)**: GitHub README.md profile generator
-- ◇ **[CostForge](https://infinitytechstack.uk/api-calculator)**: LLM API cost comparison calculator
-- ⬡ **[PropValuer](https://infinitytechstack.uk/propvaluer)**: Property valuation & rental yield calculation engine
-- ✨ **[Humaniser](https://infinitytechstack.uk/humaniser)**: Zero-dependency text humanisation tool
+
+**8 Free Browser Developer Tools**
+- ✨ **[Humaniser AI](https://infinitytechstack.uk/humaniser)**: Deterministic 9-stage AI text humaniser (unlimited words, 603 rules, citation shield)
+- ⬢ **[Prompt Studio](https://infinitytechstack.uk/prompt-playground)**: 74-model prompt compiler across 14 vendors & MCP `2026-07-28` schema builder
+- 🛡️ **[EU AI Act & UK Law Hub](https://infinitytechstack.uk/eu-ai-act)**: Omnibus `(EU) 2026/1744` & UK DUAA 2025 scope checker, fine calculator & 8 sector guides ([FinTech](https://infinitytechstack.uk/eu-ai-act/fintech-banking), [Healthcare](https://infinitytechstack.uk/eu-ai-act/healthcare-medtech), [HR](https://infinitytechstack.uk/eu-ai-act/hr-recruiting))
+- ⬡ **[Forge SEO](https://infinitytechstack.uk/forge-seo)**: Live 10-bot AI search crawler auditor, `/llms.txt` validator & JSON-LD `@graph` studio
+- ◇ **[CostForge FinOps](https://infinitytechstack.uk/api-calculator)**: Dec 2026 LLM API pricing, cache TTL, routing & [8 GPU Breakeven Guides](https://infinitytechstack.uk/api-calculator/self-hosted-8b-rtx-5060-vs-frontier-apis)
+- 🛠️ **[Claude Toolkit](https://infinitytechstack.uk/claude-toolkit)**: Verified `CLAUDE.md`, `.claude/settings.json` hooks & client-side MCP security linter
+- ◈ **[ResumeForge v4.0](https://infinitytechstack.uk/resume-builder)**: 100-point ATS CV builder, multi-page A4/Letter preview & 33 role guides
+- 🏛️ **[PropValuer Pro](https://infinitytechstack.uk/propvaluer)**: Free unlimited UK property valuation, HM Land Registry comps, SDLT & A4 print dossiers
 
 </td>
 <td width="50%">
 
-**Interactive Academies & Resources**
-- 🎓 **[Claude Academy](https://infinitytechstack.uk/claude-academy)**: Master Anthropic prompting, tool use & extended thinking
-- ⚙️ **[MCP Academy](https://infinitytechstack.uk/mcp)**: Master the Model Context Protocol architecture & servers
-- 🤖 **[Agents Academy](https://infinitytechstack.uk/agents-academy)**: Build multi-agent orchestration workflows
-- ⚡ **[OpenAI Academy](https://infinitytechstack.uk/openai-academy)**: Master OpenAI reasoning models & function calling
-- 💻 **[Cursor Academy](https://infinitytechstack.uk/cursor-academy)**: Master Composer agent mode, rules & tab autocomplete
-- 🦀 **[Rust Academy](https://infinitytechstack.uk/rust-academy)**: Systems engineering, memory layout & async programming
-- 🛡️ **[EU AI Act Hub](https://infinitytechstack.uk/eu-ai-act)**: Regulatory compliance & scope checker
-- 🛠️ **[Claude Toolkit](https://infinitytechstack.uk/claude-toolkit)**: Copy-paste configs for IDEs
+**9 Full Academies + 4 Vendor Field Guides**
+- 🚀 **[Zero to Hero](https://infinitytechstack.uk/zero-to-hero)**: 14-day beginner AI coding on-ramp
+- ⚙️ **[MCP Academy](https://infinitytechstack.uk/mcp)**: `2026-07-28` spec, SEP-2127, OAuth 2.1 & gateways
+- 💻 **[Cursor Academy](https://infinitytechstack.uk/cursor-academy)**: Composer, Agent SDK, `.mdc` rules & hooks
+- 🔥 **[Open Source AI Academy](https://infinitytechstack.uk/opensource-academy)**: llama.cpp, vLLM, quantization & local VRAM
+- ☁️ **[AWS Bedrock Academy](https://infinitytechstack.uk/bedrock-academy)**: AgentCore V2, Converse API, Guardrails & FinOps
+- ⚡ **[Inference & Harness Academy](https://infinitytechstack.uk/harness-academy)**: Rust runtimes, KV-cache & CUDA 13.5
+- 🦀 **[Rust Systems & AI Academy](https://infinitytechstack.uk/rust-academy)**: Rust 1.100, Cranelift JIT, SIMD & CUDA PTX
+- 🤖 **[Agents Academy](https://infinitytechstack.uk/agents-academy)**: Multi-agent failure modes, memory & eval harnesses
+- 🎓 **[Claude Academy](https://infinitytechstack.uk/claude-academy)**: Fable 5.2, API `2026-10-21`, caching & Claude Code
+- 📘 **4 Vendor Field Guides:** [OpenAI](https://infinitytechstack.uk/openai-academy) · [Vertex AI](https://infinitytechstack.uk/vertex-academy) · [Microsoft Foundry](https://infinitytechstack.uk/azure-foundry) · [Copilot](https://infinitytechstack.uk/copilot-academy)
 
 </td>
 </tr>
@@ -528,7 +559,8 @@ A collection of 13+ developer tools, interactive AI academies, and browser utili
 
 <div align="center">
 
-[![Tech Stack](https://img.shields.io/badge/Full_Interactive_Tech_Stack_→-infinitytechstack.uk/techstack-a855f7?style=for-the-badge)](https://infinitytechstack.uk/techstack)
+[![About & Systems Portfolio](https://img.shields.io/badge/About_%26_Systems_Portfolio_→-infinitytechstack.uk/consulting-a855f7?style=for-the-badge)](https://infinitytechstack.uk/consulting)
+[![Live Platform](https://img.shields.io/badge/Explore_Infinity_Tech_Stack_→-infinitytechstack.uk-22c9dc?style=for-the-badge)](https://infinitytechstack.uk)
 
 *Building systems from the ground up.*
 
