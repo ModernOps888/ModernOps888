@@ -54,12 +54,12 @@
   <g transform="translate(24, 159)">
     <rect x="0" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#df5f78" stroke-opacity="0.38" stroke-width="1"/>
     <text x="14" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Project SPINE v1.5.1</text>
-    <text x="262" y="21" text-anchor="end" fill="#f59cad" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">67/67 TESTS</text>
+    <text x="262" y="21" text-anchor="end" fill="#f59cad" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">88/88 TESTS</text>
     <text x="14" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">33-Vertebrae Anti-Sycophancy · &lt;0.2 us</text>
 
     <rect x="292" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#dfb048" stroke-opacity="0.38" stroke-width="1"/>
     <text x="306" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">ChronoFact v1.5.1</text>
-    <text x="554" y="21" text-anchor="end" fill="#e5c465" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">140/140</text>
+    <text x="554" y="21" text-anchor="end" fill="#e5c465" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">157/157</text>
     <text x="306" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Epistemic Drift &lt;5 ms · 74-92% Cut</text>
 
     <rect x="584" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#22c9dc" stroke-opacity="0.38" stroke-width="1"/>
@@ -68,8 +68,8 @@
     <text x="598" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">MCP Gateway · RBAC · Caching</text>
 
     <rect x="876" y="0" width="276" height="54" rx="8" fill="#131c31" stroke="#3cbf8e" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="890" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Custodian Seal v0.3.0</text>
-    <text x="1138" y="21" text-anchor="end" fill="#64d1b4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">APACHE-2.0</text>
+    <text x="890" y="21" fill="#f1f6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Custodian Seal v0.3.1</text>
+    <text x="1138" y="21" text-anchor="end" fill="#64d1b4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">60/60 TESTS</text>
     <text x="890" y="40" fill="#9fb2cf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">AST Autopoisoning · Ed25519 · MCP</text>
   </g>
 
